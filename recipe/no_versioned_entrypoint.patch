@@ -1,8 +1,0 @@
---- pyspelling-2.8.1.orig/hatch_build.py	2020-02-01 21:00:00.000000000 -0300
-+++ pyspelling-2.8.1/hatch_build.py	2022-07-21 16:18:50.147901877 -0300
-@@ -50,5 +50,4 @@
-         ]
-         metadata['scripts'] = {
-             'pyspelling': 'pyspelling.__main__:main',
--            f'pyspelling{".".join([str(x)for x in sys.version_info[:2]])}': 'pyspelling.__main__:main'
-         }
