@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.11"
-  version: "2.14"
+  version: "2.14.1"
 
 package:
   name: pyspelling
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pyspelling/pyspelling-${{ version }}.tar.gz
-  sha256: d1bb3eaca2cf45e33aa2dc6ca2cc1927b9f9b5f5449d75b043c6c16d1bdec613
+  sha256: d55034983a89148b78cf0cdfbee9df2b70ad21336b41533d185f6c1c471ea7a0
 
 build:
   number: 0
